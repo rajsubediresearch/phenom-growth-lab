@@ -798,10 +798,10 @@ version = "1.0.2"
 
 [[deps.GrowthFit]]
 deps = ["ADTypes", "Distributions", "ForwardDiff", "LinearAlgebra", "Logging", "Optimization", "OptimizationNLopt", "OrdinaryDiffEqTsit5", "Plots", "Random", "SciMLBase", "SpecialFunctions", "Statistics"]
-git-tree-sha1 = "c95259a3c5baa29e05717d9ff8ef3e7a62eab02f"
+git-tree-sha1 = "e9ce74b484957300082a9471905654515c85acb6"
 registries = "General"
 uuid = "3142d883-df95-4bd5-a657-caf749b3a4ac"
-version = "0.3.0"
+version = "0.3.1"
 
 [[deps.HTTP]]
 deps = ["Base64", "CodecZlib", "ConcurrentUtilities", "Dates", "ExceptionUnwrapping", "Logging", "LoggingExtras", "MbedTLS", "NetworkOptions", "OpenSSL", "PrecompileTools", "Random", "SimpleBufferStream", "Sockets", "URIs", "UUIDs"]
