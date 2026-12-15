@@ -16,7 +16,7 @@ fitting a curve to data and reading a confidence interval.
 | 03 | [Uncertainty](notebooks/03_uncertainty.ipynb) | Parametric bootstrap; MAE, RMSE, 95% PI coverage, and WIS; why a model can win on error and lose on score |
 | 04 | [Identifiability](notebooks/04_identifiability.ipynb) | Why some parameters can't be pinned down even when the fit looks perfect |
 | 05 | [Forecasting](notebooks/05_forecasting.ipynb) | Short-term forecasts with prediction intervals; evaluating them honestly |
-| 06 | [Rolling windows](notebooks/06_rolling_windows.ipynb) | Fit and forecast week by week across the outbreak; which model you would have picked at the time, and why AICc cannot see a turning point |
+| 06 | [Rolling windows](notebooks/06_rolling_windows.ipynb) | Fit and forecast week by week across the outbreak; which model you would have picked at the time, why AICc cannot see a turning point, and whether any model beats a flat "nothing changes" baseline |
 
 Work through them in order the first time — 03 assumes 02, and 04 explains
 something you'll have noticed in 03.
